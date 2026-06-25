@@ -20,6 +20,11 @@ import { DataProvider } from "@/context/DataContext"
 export const metadata: Metadata = {
     title: "Manutech Solutions",
     description: "İleri teknoloji çözümleri ve mühendislik hizmetleri",
+    icons: {
+        icon: "/assets/imgs/logo.png",
+        shortcut: "/assets/imgs/logo.png",
+        apple: "/assets/imgs/logo.png",
+    },
 }
 
 export default function RootLayout({
