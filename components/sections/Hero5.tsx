@@ -22,8 +22,8 @@ export default function Hero5() {
 			const cached = getFromCache<any>(CACHE_KEYS.BANNERS);
 			if (cached && isMounted) {
 				const activeBanners = cached.data
-					.filter((banner: any) => banner.durum === "1")
-					.sort((a: any, b: any) => parseInt(a.sira || "999") - parseInt(b.sira || "999"));
+					.filter((banner: Banner) => String(banner.durum) === "1")
+					.sort((a: Banner, b: Banner) => Number(a.sira ?? 999) - Number(b.sira ?? 999));
 				setBanners(activeBanners);
 				setLoading(false);
 			}
@@ -33,8 +33,8 @@ export default function Hero5() {
 				if (response?.status && Array.isArray(response.data) && isMounted) {
 					// Sadece aktif (durum: "1") banner'ları filtrele ve sırala
 					const activeBanners = response.data
-						.filter((banner) => banner.durum === "1")
-						.sort((a, b) => parseInt(a.sira || "999") - parseInt(b.sira || "999"));
+						.filter((banner) => String(banner.durum) === "1")
+						.sort((a, b) => Number(a.sira ?? 999) - Number(b.sira ?? 999));
 
 					setBanners(activeBanners);
 				}
