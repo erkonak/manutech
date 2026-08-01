@@ -7,6 +7,7 @@ import { Swiper, SwiperSlide } from 'swiper/react'
 import { getBanners, getFromCache, CACHE_KEYS } from '@/util/api'
 import type { Banner } from '@/util/api'
 import { useLanguage } from '@/context/LanguageContext'
+import './Hero5.css'
 
 export default function Hero5() {
 	const { locale, t } = useLanguage()

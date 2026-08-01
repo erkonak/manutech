@@ -1,0 +1,15 @@
+/*
+  Küçük ekran: dokunulmaz (py-188 + content).
+  Geniş ekran: cover üst/alt kırpmasın diye yükseklik oranını koru + metin ortala.
+*/
+@media (min-width: 1200px) {
+  .section-hero-5 .img-pull {
+    display: flex;
+    align-items: center;
+    min-height: clamp(700px, 48vw, 900px);
+  }
+
+  .section-hero-5 .img-pull > .container {
+    width: 100%;
+  }
+}
