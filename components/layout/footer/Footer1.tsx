@@ -128,9 +128,9 @@ export default function Footer1() {
 								<span className="text-white opacity-50">
 									Copyright © {new Date().getFullYear()} {siteInfo?.firma_adi || "Manutech Solutions"}. {t.rights}
 								</span>
-                                <span className="text-white opacity-50 d-block mt-2">
+								<span className="text-white d-block mt-2">
 									{locale === 'en' ? 'This website was made by ' : 'Bu web sitesi '}
-									<a href="https://vigoryazilim.com/" target="_blank" rel="noopener noreferrer" className="text-white text-decoration-underline hover-up">Vigor Yazılım</a>
+									<a href="https://vigoryazilim.com/" target="_blank" rel="noopener noreferrer" className="text-white fw-bold text-decoration-underline hover-up">Vigor Yazılım</a>
 									{locale === 'en' ? '' : ' tarafından yapılmıştır'}
                                 </span>
 							</div>
